@@ -17,9 +17,8 @@ export const GISCUS_CONFIG: GiscusConfig = {
   repo: "mattshen/mattshen.github.io",
   repoId: "MDEwOlJlcG9zaXRvcnk4NTM4Mjc5MA==",
   category: "Announcements",
-  // Fill in after enabling GitHub Discussions on mattshen/mattshen.github.io
-  // and installing https://github.com/apps/giscus (copy ID from https://giscus.app/)
-  categoryId: "",
+  // Requires https://github.com/apps/giscus installed on mattshen/mattshen.github.io
+  categoryId: "DIC_kwDOBRbWhs4DMKx2",
   mapping: "pathname",
   strict: "0",
   reactionsEnabled: "1",
